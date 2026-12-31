@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confidentialité — Mon Assistant CPH</title>
+<style>
+  @font-face{ font-family:"Fraunces"; font-style:normal; font-weight:100 900; font-display:swap;
+    src:url("fonts/fraunces-latin-opsz-normal.woff2") format("woff2"); }
+  :root{
+    --bg:#F3F1EC;
+    --surface:#FFFFFF;
+    --ink:#1C2024;
+    --ink-soft:#5B564D;
+    --line:#E4DFD3;
+    --accent:#B08A4E;
+    --accent-ink:#6B5326;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#171511;
+      --surface:#211E19;
+      --ink:#F1EEE6;
+      --ink-soft:#B9B2A3;
+      --line:#3A342A;
+      --accent:#D3AE71;
+      --accent-ink:#EAD6AC;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#171511;
+    --surface:#211E19;
+    --ink:#F1EEE6;
+    --ink-soft:#B9B2A3;
+    --line:#3A342A;
+    --accent:#D3AE71;
+    --accent-ink:#EAD6AC;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,"Segoe UI",Roboto,system-ui,sans-serif;
+    line-height:1.6;
+  }
+  .wrap{
+    max-width:720px;
+    margin:0 auto;
+    padding:64px 24px 96px;
+  }
+  .eyebrow{
+    display:inline-block;
+    font-family:"Fraunces","Iowan Old Style",Georgia,serif;
+    font-style:italic;
+    font-size:0.95rem;
+    color:var(--accent-ink);
+    letter-spacing:0.02em;
+    margin-bottom:8px;
+  }
+  h1{
+    font-family:"Fraunces","Iowan Old Style",Georgia,serif;
+    font-weight:600;
+    font-size:2.1rem;
+    line-height:1.2;
+    text-wrap:balance;
+    margin:0 0 6px;
+  }
+  .updated{
+    color:var(--ink-soft);
+    font-size:0.9rem;
+    margin:0 0 40px;
+  }
+  .card{
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:28px 32px;
+    margin:0 0 28px;
+  }
+  .lead{
+    font-size:1.05rem;
+    margin:0;
+  }
+  h2{
+    font-family:"Fraunces","Iowan Old Style",Georgia,serif;
+    font-weight:600;
+    font-size:1.25rem;
+    margin:40px 0 12px;
+  }
+  h2:first-of-type{margin-top:0;}
+  p{margin:0 0 14px; color:var(--ink);}
+  p.soft{color:var(--ink-soft);}
+  ul{margin:0 0 14px; padding-left:1.2em;}
+  li{margin-bottom:8px;}
+  .tag{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    background:color-mix(in srgb, var(--accent) 16%, transparent);
+    color:var(--accent-ink);
+    border-radius:999px;
+    padding:4px 12px;
+    font-size:0.85rem;
+    font-weight:600;
+    margin:0 8px 8px 0;
+  }
+  .tag::before{content:"✓";}
+  .contact{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px 24px;
+    align-items:baseline;
+  }
+  .contact dt{
+    font-weight:600;
+    color:var(--ink-soft);
+    font-size:0.85rem;
+    text-transform:uppercase;
+    letter-spacing:0.04em;
+    width:100%;
+  }
+  .contact dd{margin:0;}
+  footer{
+    margin-top:48px;
+    padding-top:20px;
+    border-top:1px solid var(--line);
+    font-size:0.85rem;
+    color:var(--ink-soft);
+  }
+  a{color:var(--accent-ink);}
+  table{ width:100%; border-collapse:collapse; margin:0 0 14px; font-size:.95rem; }
+  th, td{ text-align:left; vertical-align:top; padding:8px 10px; border-bottom:1px solid var(--line); }
+  th{ color:var(--ink-soft); font-weight:600; font-size:.85rem; }
+  .card h3{ margin:0 0 6px; font-size:1.02rem; }
+  .card + .card{ margin-top:-12px; }
+  @media (max-width:560px){
+    .wrap{ padding:40px 16px 72px; }
+    .card{ padding:20px 18px; }
+    table, tbody, tr, td{ display:block; width:100%; }
+    tr:first-child{ display:none; }
+    tr{ border-bottom:1px solid var(--line); padding:8px 0; }
+    td{ border:none; padding:2px 0; }
+    td:first-child{ font-weight:600; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="eyebrow">Mon Assistant CPH</span>
+  <h1>Politique de confidentialité</h1>
+  <p class="updated">Dernière mise à jour : 23 décembre 2026</p>
+
+  <div class="card">
+    <p class="lead">Mon Assistant CPH aide les conseillers prud’homaux dans leurs missions. Vos données personnelles de travail (vacations, notes, outils) restent sur votre appareil. Ce que vous partagez avec votre section (annuaire, planning des audiences) est chiffré sur votre appareil avant d’être envoyé : les hébergeurs stockent ces informations sans pouvoir les lire.</p>
+  </div>
+
+  <div>
+    <span class="tag">Chiffrement avant envoi</span>
+    <span class="tag">Base de données en Europe</span>
+    <span class="tag">Aucune publicité</span>
+    <span class="tag">Aucun traceur</span>
+    <span class="tag">Aucune revente</span>
+  </div>
+
+  <h2>Qui est responsable</h2>
+  <p>Le responsable du traitement est <strong>Jérôme Piquer</strong>, concepteur et éditeur de l’application, à titre personnel. Pour toute question ou demande : <a href="mailto:presidence.cph.beziers@gmail.com">presidence.cph.beziers@gmail.com</a>.</p>
+  <p class="soft">Mon Assistant CPH est une application indépendante : elle n’est ni éditée ni fournie par le ministère de la Justice. Cette politique s’applique à l’application web et à sa version Android.</p>
+
+  <h2>Ce qui reste uniquement sur votre appareil</h2>
+  <p>Sont enregistrés dans le stockage de votre navigateur ou de votre appareil, et nulle part ailleurs (sauf la sauvegarde chiffrée, les statistiques et les horaires d’audience décrits plus bas) :</p>
+  <ul>
+    <li>votre profil (nom, prénom, conseil, section, collège, coordonnées) et vos réglages ;</li>
+    <li>votre signature manuscrite, si vous l’ajoutez, pour vos relevés de vacations ;</li>
+    <li>vos vacations (dates, horaires, nature, numéros RG, notes), votre planning personnel, le suivi de vos rédactions et votre progression dans les guides.</li>
+  </ul>
+  <p>Les fichiers que vous exportez (sauvegarde, relevés) sont créés sur votre appareil et restent sous votre seul contrôle.</p>
+
+  <h2>Ce qui est partagé, et avec qui</h2>
+  <div class="card">
+    <h3>Les données de votre section</h3>
+    <p>Annuaire de la section (nom, prénom, collège, syndicat, téléphone, courriel, fonction), planning des audiences, dossiers en délibéré, réglages de la section, ainsi que la mention « dernière modification par… le… » affichée à la présidence. Ces données sont chiffrées avant envoi avec une clé tirée du code de votre section. Les personnes qui détiennent ce code peuvent les lire : les conseillers de la section, sa présidence, les greffiers autorisés (en lecture) et l’administrateur de l’application. Google, qui les héberge, ne le peut pas.</p>
+    <p>Si votre conseil l’a activé, un annuaire commun à tout le conseil (nom, prénom, collège, téléphone, courriel) est publié de la même façon, chiffré avec un code propre au conseil.</p>
+    <p>Depuis l’annuaire, vous pouvez ajouter des fiches aux contacts de votre téléphone. Le fichier de contacts est créé sur votre appareil : l’application n’envoie rien à personne. Une fois dans vos contacts, ces coordonnées suivent les réglages de votre téléphone, par exemple leur synchronisation avec un compte Google ou iCloud.</p>
+  </div>
+  <div class="card">
+    <h3>Votre sauvegarde personnelle</h3>
+    <p>Dès que vous avez rejoint votre section, et pour que vous retrouviez vos données sur un nouvel appareil, une copie de vos vacations, de votre planning personnel, du suivi de vos rédactions et de vos outils est envoyée chiffrée, avec une clé tirée du code de votre section. Google ne peut pas la lire ; une personne qui détient ce code et dispose des compétences techniques nécessaires pourrait en revanche la déchiffrer.</p>
+  </div>
+  <div class="card">
+    <h3>Les statistiques de vacations</h3>
+    <p>Pour les statistiques de la section et du conseil, seule la durée totale de vos vacations par nature est envoyée, chiffrée comme les données de la section — sans dates, sans dossiers, sans notes.</p>
+    <h3>Le contrôle des durées d’audience</h3>
+    <p>Pour vous signaler un écart de durée avec les autres membres de votre formation, la date, la nature, la section et les heures de début et de fin de vos audiences des trois derniers mois sont partagées avec votre section, chiffrées comme les données de la section — sans dossiers, sans notes, sans frais. Seul le conseiller qui saisit sa vacation voit l’écart, sans le nom de ses collègues.</p>
+  </div>
+  <div class="card">
+    <h3>Les modèles de rédaction</h3>
+    <p>Les modèles Word sont hébergés sur Google Drive. Quand vous en téléchargez un, votre navigateur s’adresse directement à Google, qui reçoit alors les informations techniques habituelles d’une visite (adresse IP, type d’appareil et, si vous êtes connecté à un compte Google, ce compte). L’application n’envoie à Google ni votre nom ni votre recherche. Le document que vous complétez reste sur votre appareil.</p>
+    <h3>Les rubriques consultées et le quizz</h3>
+    <p>L’application compte, par section et par mois, le nombre d’ouvertures de chaque rubrique et, pour chaque question du quizz, le nombre de réponses et d’erreurs. Ces compteurs ne contiennent ni nom ni identifiant : personne ne peut savoir qui a consulté une rubrique ou répondu à une question. Seul l’administrateur les voit. Vos notes au quizz restent sur votre appareil.</p>
+    <h3>Les fiches « déplacements en cas d’alerte météo rouge »</h3>
+    <p>Si vous répondez au questionnaire (facultatif) : accord de principe pour remplacer un collègue, distance jusqu’au conseil, mode de déplacement, difficultés du trajet, et souhait d’être dispensé de déplacement en cas de canicule ou de grand froid, sans aucun motif à donner. Ces réponses sont chiffrées de telle sorte que seuls le président et le vice-président du conseil et l’administrateur peuvent les lire.</p>
+  </div>
+  <div class="card">
+    <h3>Les notifications</h3>
+    <p>Si vous les activez, l’adresse technique d’abonnement de votre appareil (fournie par le service de notification de votre navigateur) est enregistrée avec l’identifiant de votre fiche, pour vous prévenir d’un changement de votre planning ou d’une vigilance météo rouge. Le contenu des notifications (nature et date de l’audience concernée) est chiffré jusqu’à votre appareil.</p>
+    <p>Pour le rappel la veille de vos audiences (réglable à part, sur chaque appareil), la liste des audiences à venir de la section est confiée au service d’envoi des notifications : pour chacune, l’identifiant de fiche des conseillers désignés, la date, le type d’audience et l’horaire habituel de la section — jamais de nom ni de rôle. Cette liste est remplacée à chaque modification du planning, et chaque audience en est retirée 30 jours après sa date.</p>
+    <p>Si vous abonnez votre agenda (Mon planning › « Abonner mon agenda »), ce même service sert à votre agenda (Google, Outlook, iPhone…) un lien qui vous est propre. Vos audiences de section y figurent avec leur date, leur type, leur horaire et la composition de la formation. Les noms de la composition sont envoyés par votre seul appareil, chiffrés avec une clé qui ne figure que dans votre lien : le service ne les garde jamais en clair et ne les déchiffre que le temps de répondre à votre agenda. Toute personne qui détient votre lien voit ces informations : ne le partagez pas. Vous pouvez le régénérer ou le supprimer à tout moment. Une fois dans votre agenda, ces informations suivent les règles de son éditeur.</p>
+  </div>
+  <div class="card">
+    <h3>La recherche d’une entreprise</h3>
+    <p>Dans l’outil « Identification IDCC/Section », la recherche par entreprise envoie le nom ou le numéro SIRET que vous saisissez à l’annuaire public des entreprises de l’État, pour afficher les conventions collectives déclarées par l’employeur. Rien d’autre n’est envoyé, et rien n’est enregistré par l’application.</p>
+  </div>
+  <div class="card">
+    <h3>Les informations techniques</h3>
+    <p>La date de votre dernière synchronisation est enregistrée avec l’identifiant de votre fiche, pour le suivi de la présidence et de l’administrateur. Pour l’alerte météo sont enregistrés le département surveillé par le conseil et les références des fiches du président et du vice-président du conseil. Le nom de la personne désignée administrateur de l’application est lisible par les appareils, pour afficher son accès.</p>
+  </div>
+
+  <h2>Prestataires et lieux de traitement</h2>
+  <table>
+    <tr><th>Prestataire</th><th>Rôle</th><th>Ce qu’il voit</th></tr>
+    <tr><td>Google (Firebase, Cloud Firestore)</td><td>Base de données de l’application, située dans l’Union européenne (Belgique et Pays-Bas, avec une copie de contrôle en Finlande). Le logiciel Firebase lui-même est fourni avec l’application (hébergé sur GitHub) : Google n’est contacté que lors des échanges avec la base de données.</td><td>Des données chiffrées qu’il ne peut pas lire ; les quelques informations techniques décrites ci-dessus ; votre adresse IP.</td></tr>
+    <tr><td>Google (reCAPTCHA, via Firebase App Check)</td><td>Protection contre les abus : vérifie, de façon invisible, que les échanges avec la base de données viennent bien de l’application et non d’un autre programme.</td><td>Votre adresse IP et des informations techniques sur votre navigateur et votre utilisation de la page, selon les <a href="https://policies.google.com/privacy">règles de confidentialité</a> et les <a href="https://policies.google.com/terms">conditions d’utilisation</a> de Google.</td></tr>
+    <tr><td>Cloudflare</td><td>Service d’envoi des notifications et de surveillance de la vigilance météo.</td><td>Le code de section, l’identifiant de fiche et la nature et la date du changement à notifier, le temps de l’envoi ; pour les rappels de la veille et l’agenda par abonnement, la liste des audiences de la section (identifiant de fiche, date, type, horaire), gardée jusqu’à 30 jours après la date de chaque audience ; si vous abonnez votre agenda, la composition de vos audiences, chiffrée avec la clé de votre lien ; votre adresse IP. Journaux techniques conservés 7 jours au plus.</td></tr>
+    <tr><td>Services de notification (Google, Apple ou Mozilla, selon votre navigateur)</td><td>Acheminement des notifications jusqu’à votre appareil.</td><td>Un message chiffré qu’ils ne peuvent pas lire, et son heure d’envoi.</td></tr>
+    <tr><td>GitHub (GitHub Pages)</td><td>Hébergement des fichiers de l’application.</td><td>Votre adresse IP et la date de vos visites, selon sa propre politique.</td></tr>
+    <tr><td>Direction interministérielle du numérique (API « Recherche d’entreprises »)</td><td>Annuaire public des entreprises, interrogé par l’outil « Identification IDCC/Section ».</td><td>Le nom ou le numéro SIRET de l’entreprise recherchée ; votre adresse IP.</td></tr>
+    <tr><td>Météo-France</td><td>Carte de vigilance, consultée par le service d’envoi des notifications.</td><td>Aucune donnée vous concernant.</td></tr>
+  </table>
+  <p>Google, Cloudflare et GitHub sont des sociétés soumises au droit américain. Les transferts de données vers les États-Unis qui peuvent en résulter (adresse IP, données techniques) sont encadrés par les garanties qu’elles mettent en œuvre au titre du RGPD, notamment le cadre de protection des données UE–États-Unis ou les clauses contractuelles types de la Commission européenne.</p>
+
+  <h2>Pourquoi ces données sont traitées</h2>
+  <ul>
+    <li>Protéger la base de données contre les abus (reCAPTCHA) — sur le fondement de l’intérêt légitime à assurer la sécurité du service.</li>
+    <li>Organiser l’activité des sections et du conseil : planning des audiences, annuaire, échanges et remplacements, délibérés, statistiques — sur le fondement de l’intérêt légitime à assurer le bon fonctionnement de ces activités. La sauvegarde personnelle chiffrée, faite automatiquement, relève du même fondement : elle évite de perdre vos données en changeant d’appareil.</li>
+    <li>Les fonctions facultatives (notifications, fiches déplacements) reposent sur votre choix de les utiliser : vous pouvez les désactiver ou modifier vos réponses à tout moment dans les Réglages.</li>
+  </ul>
+
+  <h2>Combien de temps</h2>
+  <ul>
+    <li>Données de votre appareil : jusqu’à ce que vous les effaciez (réinitialisation dans les Réglages, ou suppression des données du site dans votre navigateur).</li>
+    <li>Données de la section : tant que la section utilise l’application ; une fiche retirée de l’annuaire par la présidence ou l’administrateur disparaît des données partagées.</li>
+    <li>Sauvegarde personnelle, statistiques de vacations, horaires d’audience partagés, fiche déplacements, date de dernière synchronisation : remplacées à chaque mise à jour, effacées sur demande.</li>
+    <li>Abonnement aux notifications : jusqu’à leur désactivation sur l’appareil, ou jusqu’à ce que le service de notification le déclare expiré.</li>
+    <li>Liste des audiences pour les rappels de la veille et l’agenda par abonnement : chaque audience jusqu’à 30 jours après sa date ; la liste entière disparaît d’elle-même si elle n’est plus mise à jour pendant 130 jours.</li>
+    <li>Lien d’agenda et composition chiffrée de vos audiences : jusqu’à ce que vous supprimiez ou régénériez le lien, ou 400 jours sans mise à jour.</li>
+  </ul>
+
+  <h2>Sécurité</h2>
+  <p>Le chiffrement (AES-256) est fait sur votre appareil, avant tout envoi, et toutes les communications passent par des connexions sécurisées (HTTPS). Les codes de section ne sont jamais stockés en clair chez les hébergeurs ; ils ne sont transmis qu’au service d’envoi des notifications, qui en a besoin pour trouver les destinataires. L’espace administrateur est protégé par une phrase de passe qui n’est enregistrée nulle part.</p>
+
+  <h2>Vos droits</h2>
+  <p>Vous pouvez demander l’accès à vos données, leur rectification, leur effacement, la limitation de leur traitement, vous opposer à celui-ci, ou retirer votre accord pour une fonction facultative, en écrivant à <a href="mailto:presidence.cph.beziers@gmail.com">presidence.cph.beziers@gmail.com</a>. Une réponse vous sera apportée dans un délai d’un mois. Vous pouvez aussi adresser une réclamation à la CNIL (<a href="https://www.cnil.fr">www.cnil.fr</a>).</p>
+
+  <h2>Ce que l’application ne fait pas</h2>
+  <p>Aucune publicité, aucun outil de mesure d’audience, aucun traceur, aucun cookie, aucune revente ni aucun partage commercial de données.</p>
+
+  <h2>Mineurs</h2>
+  <p class="soft">Cette application est un outil professionnel destiné aux conseillers prud’homaux ; elle n’est pas conçue pour être utilisée par des mineurs.</p>
+
+  <h2>Modifications de cette politique</h2>
+  <p>Cette page est mise à jour quand l’application évolue. La date de dernière mise à jour figure en haut de la page.</p>
+
+  <footer>
+    Mon Assistant CPH — application indépendante, conçue et éditée à titre personnel par Jérôme Piquer. Contact : <a href="mailto:presidence.cph.beziers@gmail.com">presidence.cph.beziers@gmail.com</a>.
+  </footer>
+</div>
+</body>
+</html>
